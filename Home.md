@@ -17,7 +17,7 @@ springboot + netty 非阻塞NIO模型
 1. 采用netty网络通信框架，同时支持Http，Socket，WebSocket
 2. Google Protobuf 协议
 3. 帧同步和状态同步混合实现
-4. session管理(新增、删除、心跳)
+4. session管理(新增、删除)
 5. 切分业务系统，实现数据库分流
 6. 实现修改线上bug无需重启服务器
 7. 日志分析
@@ -26,7 +26,7 @@ springboot + netty 非阻塞NIO模型
 ```
 ```
 完成功能:
-1. netty 服务器启动，对应消息处理(同步or异步)
+1. netty 服务器启动，对应消息处理(同步or异步)，心跳检测
 2. Protobuf协议序列化，自定义编码解码
 4. session的创建与销毁
 9. 通过spring观察者模式，异步主动推送客户端消息
